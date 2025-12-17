@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "React",
+    "level": 95,
+    "icon": "⚛️",
+    "category": "Frontend",
+    "description": "Développement d'applications React modernes avec hooks, context API, et optimisations de performance.",
+    "experience": "4 ans",
+    "projects": 15
+  },
+  {
+    "id": 2,
+    "name": "TypeScript",
+    "level": 90,
+    "icon": "📘",
+    "category": "Language",
+    "description": "Développement typé pour JavaScript avec interfaces, types avancés et intégration avec frameworks modernes.",
+    "experience": "3 ans",
+    "projects": 12
+  },
+  {
+    "id": 3,
+    "name": "Node.js",
+    "level": 88,
+    "icon": "🟢",
+    "category": "Backend",
+    "description": "Développement d'APIs REST et GraphQL, microservices, et applications temps réel avec Socket.io.",
+    "experience": "4 ans",
+    "projects": 18
+  },
+  {
+    "id": 4,
+    "name": "Vue.js",
+    "level": 85,
+    "icon": "💚",
+    "category": "Frontend",
+    "description": "Création d'applications Vue.js avec Vuex, Vue Router, et Composition API.",
+    "experience": "3 ans",
+    "projects": 8
+  },
+  {
+    "id": 5,
+    "name": "Python",
+    "level": 80,
+    "icon": "🐍",
+    "category": "Language",
+    "description": "Développement d'APIs avec FastAPI/Django, scripts d'automatisation, et analyse de données.",
+    "experience": "2 ans",
+    "projects": 6
+  },
+  {
+    "id": 6,
+    "name": "MongoDB",
+    "level": 85,
+    "icon": "🍃",
+    "category": "Database",
+    "description": "Conception de bases de données NoSQL, optimisation des requêtes, et intégration avec Node.js.",
+    "experience": "3 ans",
+    "projects": 10
+  },
+  {
+    "id": 7,
+    "name": "PostgreSQL",
+    "level": 82,
+    "icon": "🐘",
+    "category": "Database",
+    "description": "Conception de bases de données relationnelles, requêtes complexes, et optimisation des performances.",
+    "experience": "3 ans",
+    "projects": 8
+  },
+  {
+    "id": 8,
+    "name": "AWS",
+    "level": 75,
+    "icon": "☁️",
+    "category": "Cloud",
+    "description": "Déploiement et gestion d'applications sur AWS (EC2, S3, RDS, Lambda, CloudFormation).",
+    "experience": "2 ans",
+    "projects": 7
+  },
+  {
+    "id": 9,
+    "name": "Docker",
+    "level": 78,
+    "icon": "🐳",
+    "category": "DevOps",
+    "description": "Containerisation d'applications, Docker Compose, et intégration dans les pipelines CI/CD.",
+    "experience": "2 ans",
+    "projects": 9
+  },
+  {
+    "id": 10,
+    "name": "Next.js",
+    "level": 88,
+    "icon": "▲",
+    "category": "Frontend",
+    "description": "Développement d'applications React avec SSR/SSG, optimisation SEO, et déploiement Vercel.",
+    "experience": "2 ans",
+    "projects": 6
+  },
+  {
+    "id": 11,
+    "name": "Tailwind CSS",
+    "level": 92,
+    "icon": "🎨",
+    "category": "Styling",
+    "description": "Création d'interfaces modernes et responsives avec utility-first CSS framework.",
+    "experience": "3 ans",
+    "projects": 14
+  },
+  {
+    "id": 12,
+    "name": "React Native",
+    "level": 80,
+    "icon": "📱",
+    "category": "Mobile",
+    "description": "Développement d'applications mobiles cross-platform avec navigation native et APIs.",
+    "experience": "2 ans",
+    "projects": 4
+  },
+  {
+    "id": 13,
+    "name": "GraphQL",
+    "level": 75,
+    "icon": "🔗",
+    "category": "API",
+    "description": "Conception d'APIs GraphQL avec Apollo Server, résolveurs optimisés, et intégration frontend.",
+    "experience": "1.5 ans",
+    "projects": 5
+  },
+  {
+    "id": 14,
+    "name": "Firebase",
+    "level": 83,
+    "icon": "🔥",
+    "category": "Backend",
+    "description": "Développement d'applications avec Firestore, Authentication, Cloud Functions, et Hosting.",
+    "experience": "2 ans",
+    "projects": 7
+  },
+  {
+    "id": 15,
+    "name": "Git",
+    "level": 90,
+    "icon": "📝",
+    "category": "Tools",
+    "description": "Gestion de versions avancée, workflows Git Flow, et collaboration en équipe.",
+    "experience": "4 ans",
+    "projects": 25
+  }
+]

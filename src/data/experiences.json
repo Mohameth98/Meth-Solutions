@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "company": "TechCorp Solutions",
+    "position": "Développeur Full Stack Senior",
+    "duration": "Mars 2022 - Présent",
+    "startDate": "2022-03-01",
+    "endDate": null,
+    "description": "Leadership technique sur des projets d'envergure, développement d'applications web complexes avec React, Node.js et PostgreSQL. Encadrement d'une équipe de 3 développeurs juniors et mise en place des meilleures pratiques de développement.",
+    "responsibilities": [
+      "Développement d'applications web full-stack avec React et Node.js",
+      "Architecture et conception de bases de données PostgreSQL",
+      "Encadrement et formation de développeurs juniors",
+      "Mise en place de pipelines CI/CD avec GitHub Actions",
+      "Optimisation des performances et de la sécurité des applications",
+      "Collaboration avec les équipes UX/UI et Product Management"
+    ],
+    "achievements": [
+      "Réduction de 40% du temps de chargement des applications",
+      "Mise en place d'une architecture microservices",
+      "Formation de 3 développeurs juniors promus seniors",
+      "Implémentation de tests automatisés (couverture 85%)"
+    ],
+    "technologies": ["React", "Node.js", "PostgreSQL", "AWS", "Docker", "TypeScript", "GraphQL"],
+    "location": "Paris, France",
+    "type": "work",
+    "companySize": "50-100 employés",
+    "industry": "Technologie"
+  },
+  {
+    "id": 2,
+    "company": "StartupXYZ",
+    "position": "Développeur Frontend",
+    "duration": "Juin 2020 - Février 2022",
+    "startDate": "2020-06-01",
+    "endDate": "2022-02-28",
+    "description": "Développement d'interfaces utilisateur modernes et responsives pour une application SaaS. Optimisation des performances et amélioration de l'expérience utilisateur avec Vue.js et TypeScript.",
+    "responsibilities": [
+      "Développement d'interfaces utilisateur avec Vue.js et TypeScript",
+      "Intégration d'APIs REST et optimisation des performances",
+      "Mise en place de tests unitaires et d'intégration",
+      "Collaboration étroite avec l'équipe design",
+      "Maintenance et amélioration continue du code existant",
+      "Participation aux revues de code et à la planification des sprints"
+    ],
+    "achievements": [
+      "Amélioration de 60% des métriques de performance",
+      "Réduction de 50% des bugs en production",
+      "Mise en place d'un système de design cohérent",
+      "Migration réussie de JavaScript vers TypeScript"
+    ],
+    "technologies": ["Vue.js", "TypeScript", "Sass", "Jest", "Webpack", "Figma"],
+    "location": "Lyon, France",
+    "type": "work",
+    "companySize": "10-50 employés",
+    "industry": "SaaS"
+  },
+  {
+    "id": 3,
+    "company": "WebAgency Pro",
+    "position": "Développeur Web Junior",
+    "duration": "Septembre 2019 - Mai 2020",
+    "startDate": "2019-09-01",
+    "endDate": "2020-05-31",
+    "description": "Premier poste en tant que développeur web, création de sites vitrine et e-commerce pour des PME. Apprentissage des fondamentaux du développement web moderne et des méthodologies agiles.",
+    "responsibilities": [
+      "Développement de sites web avec HTML, CSS, JavaScript",
+      "Intégration de maquettes Photoshop/Figma",
+      "Développement de sites WordPress personnalisés",
+      "Maintenance et mise à jour de sites existants",
+      "Support technique client",
+      "Participation aux réunions client et estimation des projets"
+    ],
+    "achievements": [
+      "Livraison de 15+ sites web dans les délais",
+      "Satisfaction client de 95%",
+      "Montée en compétences rapide sur React",
+      "Contribution à l'amélioration des processus internes"
+    ],
+    "technologies": ["HTML", "CSS", "JavaScript", "WordPress", "PHP", "MySQL", "React"],
+    "location": "Marseille, France",
+    "type": "work",
+    "companySize": "5-10 employés",
+    "industry": "Agence Web"
+  },
+  {
+    "id": 4,
+    "company": "École Supérieure d'Informatique",
+    "position": "Master en Génie Logiciel",
+    "duration": "Septembre 2018 - Juillet 2020",
+    "startDate": "2018-09-01",
+    "endDate": "2020-07-31",
+    "description": "Formation approfondie en développement logiciel, architecture système et gestion de projet. Spécialisation en développement web et mobile avec un mémoire sur l'optimisation des performances des applications React.",
+    "responsibilities": [
+      "Étude des algorithmes et structures de données",
+      "Développement d'applications avec Java, C++, Python",
+      "Gestion de projet avec méthodologies Agile/Scrum",
+      "Conception et modélisation UML",
+      "Développement d'une application mobile (projet de fin d'études)",
+      "Stage de 6 mois chez WebAgency Pro"
+    ],
+    "achievements": [
+      "Diplôme obtenu avec mention Très Bien (17/20)",
+      "Projet de fin d'études primé par le jury",
+      "Stage transformé en CDI",
+      "Participation à 2 hackathons (1 victoire)"
+    ],
+    "technologies": ["Java", "C++", "Python", "SQL", "UML", "Git", "React Native"],
+    "location": "Paris, France",
+    "type": "education",
+    "companySize": "1000+ étudiants",
+    "industry": "Éducation"
+  },
+  {
+    "id": 5,
+    "company": "Freelance",
+    "position": "Développeur Web Freelance",
+    "duration": "Janvier 2021 - Présent",
+    "startDate": "2021-01-01",
+    "endDate": null,
+    "description": "Activité freelance en parallèle du travail salarié, développement de projets web pour des clients variés. Spécialisation dans les applications React et Node.js avec un focus sur la performance et l'expérience utilisateur.",
+    "responsibilities": [
+      "Développement d'applications web sur mesure",
+      "Conseil technique et audit de code",
+      "Formation et accompagnement d'équipes",
+      "Maintenance et évolution d'applications existantes",
+      "Gestion complète des projets client",
+      "Veille technologique et R&D"
+    ],
+    "achievements": [
+      "25+ projets réalisés avec succès",
+      "Taux de satisfaction client de 98%",
+      "Développement d'une bibliothèque open source (500+ stars GitHub)",
+      "Chiffre d'affaires annuel de 45k€"
+    ],
+    "technologies": ["React", "Node.js", "TypeScript", "Next.js", "MongoDB", "AWS", "Vercel"],
+    "location": "Remote",
+    "type": "freelance",
+    "companySize": "Solo",
+    "industry": "Freelance"
+  }
+]
